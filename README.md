@@ -4,7 +4,9 @@
 <br><br><br>
 <div align=center>
 <img src="images/image.png" width=575></img>
-<video src="images/video.mp4"></video>
+  
+https://github.com/user-attachments/assets/07ddde5e-d641-42b4-997a-c46c4685ebaf
+
 </div>
 <br><br><br>
 
